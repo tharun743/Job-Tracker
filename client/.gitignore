@@ -5,8 +5,13 @@
 /.pnp
 .pnp.js
 
+
 # testing
 /coverage
+
+# backend 
+server/.env
+server/.node_modules
 
 # production
 /build
